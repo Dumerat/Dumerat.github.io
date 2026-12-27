@@ -776,16 +776,16 @@ body.theme-kernel-panic {
   --secondary: #5eead4;
   --accent: #38bdf8;
 
-  --bg-body: #061314;
-  --bg-card: #0a1d1f;
-  --bg-card-alt: #08181a;
-  --bg-header: rgba(6, 19, 20, 0.88);
+  --bg-body: #051316;
+  --bg-card: #081c20;
+  --bg-card-alt: #06171a;
+  --bg-header: rgba(5, 19, 22, 0.9);
 
   --text-main: #f0fdfa;
   --text-muted: #99f6e4;
   --text-sub: #5eead4;
 
-  --border-color: #13383b;
+  --border-color: #103236;
   --border-focus: #2dd4bf;
 
   --badge-bg: rgba(45, 212, 191, 0.14);
@@ -793,10 +793,10 @@ body.theme-kernel-panic {
   --badge-success-bg: rgba(45, 212, 191, 0.16);
   --badge-success-text: #5eead4;
 
-  background-color: #061314;
+  background-color: #051316;
   background-image:
-    linear-gradient(to right, rgba(45, 212, 191, 0.06) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(45, 212, 191, 0.06) 1px, transparent 1px);
+    linear-gradient(to right, rgba(45, 212, 191, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45, 212, 191, 0.05) 1px, transparent 1px);
   background-size: 36px 36px;
 }
 
@@ -828,20 +828,23 @@ body.theme-kernel-panic .lang-switch a.active {
 }
 
 body.theme-kernel-panic .kp-mascot-wrap {
-  display: inline-flex;
-  padding: 6px;
-  border-radius: 26px;
-  background: linear-gradient(135deg, rgba(45, 212, 191, 0.4), rgba(56, 189, 248, 0.25));
-  box-shadow: 0 0 35px rgba(45, 212, 191, 0.25);
-  margin-bottom: 1.5rem;
+  display: flex;
+  width: fit-content;
+  margin: 0 auto 1.5rem;
+  padding: 0;
+  border-radius: 24px;
+  border: 1px solid rgba(45, 212, 191, 0.25);
+  background-color: #051316;
+  box-shadow: 0 0 40px rgba(45, 212, 191, 0.16);
+  overflow: hidden;
 }
 
 body.theme-kernel-panic .kp-mascot-img {
-  width: 128px;
-  height: 128px;
-  border-radius: 21px;
+  width: 132px;
+  height: 132px;
+  display: block;
   object-fit: cover;
-  border: 2px solid #061314;
+  object-position: center;
 }
 
 body.theme-kernel-panic code,
