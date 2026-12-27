@@ -754,3 +754,107 @@ footer.site-footer {
     width: 100%;
   }
 }
+
+/* App Icon Image */
+.app-icon-img {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Kernel Panic Dedicated Theme (Cyber-Teal Grid & Mascot DA)
+   ========================================================================== */
+body.theme-kernel-panic {
+  --primary: #2dd4bf;
+  --primary-hover: #14b8a6;
+  --primary-light: rgba(45, 212, 191, 0.12);
+  --secondary: #5eead4;
+  --accent: #38bdf8;
+
+  --bg-body: #061314;
+  --bg-card: #0a1d1f;
+  --bg-card-alt: #08181a;
+  --bg-header: rgba(6, 19, 20, 0.88);
+
+  --text-main: #f0fdfa;
+  --text-muted: #99f6e4;
+  --text-sub: #5eead4;
+
+  --border-color: #13383b;
+  --border-focus: #2dd4bf;
+
+  --badge-bg: rgba(45, 212, 191, 0.14);
+  --badge-text: #5eead4;
+  --badge-success-bg: rgba(45, 212, 191, 0.16);
+  --badge-success-text: #5eead4;
+
+  background-color: #061314;
+  background-image:
+    linear-gradient(to right, rgba(45, 212, 191, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(45, 212, 191, 0.06) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+body.theme-kernel-panic .hero::before {
+  background: radial-gradient(circle, rgba(45, 212, 191, 0.2) 0%, rgba(56, 189, 248, 0.06) 50%, transparent 70%);
+}
+
+body.theme-kernel-panic .hero h1 span.gradient {
+  background: linear-gradient(135deg, #5eead4 0%, #2dd4bf 50%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+body.theme-kernel-panic .btn-primary {
+  background-color: #2dd4bf;
+  color: #042f2e;
+  font-weight: 700;
+  box-shadow: 0 4px 18px 0 rgba(45, 212, 191, 0.35);
+}
+
+body.theme-kernel-panic .btn-primary:hover {
+  background-color: #5eead4;
+  box-shadow: 0 6px 24px 0 rgba(45, 212, 191, 0.5);
+}
+
+body.theme-kernel-panic .lang-switch a.active {
+  background-color: #2dd4bf;
+  color: #042f2e;
+}
+
+body.theme-kernel-panic .kp-mascot-wrap {
+  display: inline-flex;
+  padding: 6px;
+  border-radius: 26px;
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.4), rgba(56, 189, 248, 0.25));
+  box-shadow: 0 0 35px rgba(45, 212, 191, 0.25);
+  margin-bottom: 1.5rem;
+}
+
+body.theme-kernel-panic .kp-mascot-img {
+  width: 128px;
+  height: 128px;
+  border-radius: 21px;
+  object-fit: cover;
+  border: 2px solid #061314;
+}
+
+body.theme-kernel-panic code,
+body.theme-kernel-panic .kp-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body.theme-kernel-panic .hero-tag {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+}
+
+body.theme-kernel-panic .verification-box {
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.08) 0%, rgba(10, 29, 31, 0.9) 100%);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+}
