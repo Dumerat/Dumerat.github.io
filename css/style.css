@@ -861,3 +861,174 @@ body.theme-kernel-panic .verification-box {
   background: linear-gradient(135deg, rgba(45, 212, 191, 0.08) 0%, rgba(10, 29, 31, 0.9) 100%);
   border: 1px solid rgba(45, 212, 191, 0.3);
 }
+
+/* Hero Game Layout (Icon + H1 + CTA) */
+.hero-game {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2.5rem;
+  text-align: left;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.hero-game-text {
+  flex: 1;
+}
+
+.hero-game .hero-cta {
+  justify-content: flex-start;
+}
+
+.hero-game .lead {
+  margin: 0 0 1.75rem;
+}
+
+.hero-game .kp-mascot-wrap {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.hero-game .kp-mascot-img {
+  width: 168px;
+  height: 168px;
+}
+
+@media (max-width: 760px) {
+  .hero-game {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+  }
+
+  .hero-game .hero-cta {
+    justify-content: center;
+  }
+
+  .hero-game .lead {
+    margin: 0 auto 1.75rem;
+  }
+
+  .hero-game .kp-mascot-img {
+    width: 136px;
+    height: 136px;
+  }
+}
+
+/* Structured Key Features List */
+.feature-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+}
+
+.feature-item {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  position: relative;
+  padding-left: 2.75rem;
+  transition: var(--transition);
+}
+
+.feature-item:hover {
+  border-color: var(--border-focus);
+  transform: translateY(-2px);
+}
+
+.feature-item::before {
+  content: "▸";
+  position: absolute;
+  left: 1.15rem;
+  top: 1.45rem;
+  color: var(--primary);
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+.feature-item strong {
+  color: var(--text-main);
+}
+
+.feature-item {
+  color: var(--text-muted);
+  font-size: 0.96rem;
+  line-height: 1.6;
+}
+
+/* Gameplay Screenshots Gallery */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.screenshot-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.screenshot-card:hover {
+  border-color: var(--border-focus);
+  transform: translateY(-2px);
+}
+
+.screenshot-placeholder {
+  aspect-ratio: 9 / 16;
+  max-height: 360px;
+  width: 100%;
+  background: radial-gradient(circle at center, rgba(45, 212, 191, 0.1) 0%, #051316 75%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.screenshot-placeholder span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.screenshot-caption {
+  padding: 1rem 1.25rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+/* Conclusion CTA Banner */
+.conclusion-box {
+  margin-top: 2.5rem;
+  text-align: center;
+  padding: 2.25rem 1.75rem;
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.1) 0%, rgba(10, 29, 31, 0.95) 100%);
+  border: 1px solid rgba(45, 212, 191, 0.3);
+  border-radius: var(--radius-lg);
+}
+
+.conclusion-box p {
+  color: var(--text-muted);
+  font-size: 1.05rem;
+  margin-bottom: 0.75rem;
+}
+
+.conclusion-tagline {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 1.5rem;
+}
